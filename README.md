@@ -147,6 +147,6 @@ The completed functional test cases have passed with zero reported errors.
 
 S.Kishore Naik
 
-##Conclusion
+## Conclusion
 
 Developed a processor-design project to explore computer architecture and RTL design using Verilog HDL.
